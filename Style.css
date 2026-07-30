@@ -1,0 +1,47 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: #999966;
+}
+
+.div-one {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+  width: 500px;
+  height: 500px;
+
+}
+
+.input {
+  height: 50px;
+  width: 400px;
+  margin-top: 16px;
+  background-color: #e5354f;
+  border-radius: 1vh;
+  color: white;
+  
+}
+
+.text {
+  color: white;
+  font-family: 'Open Sans', Sans-Serif;
+  font-size: 100px;
+}
+
+p {
+  font-family: 'Opens Sans', Sans-Serif;
+  color: white;
+}
